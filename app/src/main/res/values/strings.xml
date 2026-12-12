@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClashOffline</string>
+    <string name="btn_collect">جمع الموارد (+250)</string>
+    <string name="btn_upgrade_th">ترقية بيت القرية</string>
+    <string name="resources_format">بيت القرية: %1$d | ذهب: %2$d | إكسير: %3$d</string>
+    <string name="status_ready">جاهز للعمل بدون إنترنت.</string>
+    <string name="status_collected">تم جمع 250 ذهب و250 إكسير وحفظ التقدم.</string>
+    <string name="status_upgraded">تمت الترقية إلى بيت القرية مستوى %1$d!</string>
+    <string name="status_not_enough">الموارد غير كافية (المطلوب %1$d من كل مورد).</string>
+</resources>
